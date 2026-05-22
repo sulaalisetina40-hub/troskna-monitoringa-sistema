@@ -1,0 +1,31 @@
+body{
+    font-family: Arial;
+    background:#f0f0f0;
+    text-align:center;
+    margin-top:100px;
+}
+
+.container{
+    background:white;
+    width:400px;
+    margin:auto;
+    padding:30px;
+    border-radius:10px;
+}
+
+#db{
+    font-size:50px;
+    margin:20px;
+}
+
+#status{
+    font-size:30px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+button{
+    padding:10px 20px;
+    margin:10px;
+    font-size:16px;
+}
